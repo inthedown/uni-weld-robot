@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_splash1.png.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/splash1.png"
+    },
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_push1.png.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/push1.png"
+    },
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_logo.png.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/logo.png"
+    },
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_launch_screen.xml.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/launch_screen.xml"
+    },
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_icon.png.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/icon.png"
+    },
+    {
+        "merged": "com.mitan.weldRobot.simpleDemo-debug-14:/drawable_icon1.png.flat",
+        "source": "com.mitan.weldRobot.simpleDemo-main-16:/drawable/icon1.png"
+    }
+]

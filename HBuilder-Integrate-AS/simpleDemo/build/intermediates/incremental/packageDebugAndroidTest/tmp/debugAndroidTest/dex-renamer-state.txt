@@ -1,0 +1,4 @@
+#Thu Aug 07 00:49:47 CST 2025
+base.0=/Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

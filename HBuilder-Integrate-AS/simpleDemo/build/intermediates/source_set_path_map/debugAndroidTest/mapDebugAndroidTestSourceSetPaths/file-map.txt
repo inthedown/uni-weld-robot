@@ -1,0 +1,4 @@
+com.mitan.weldRobot.test.simpleDemo-androidTest-0 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/generated/res/resValues/androidTest/debug
+com.mitan.weldRobot.test.simpleDemo-mergeDebugAndroidTestResources-1 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.mitan.weldRobot.test.simpleDemo-mergeDebugAndroidTestResources-2 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.mitan.weldRobot.test.simpleDemo-debugAndroidTest-3 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

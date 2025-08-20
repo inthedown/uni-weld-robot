@@ -1,0 +1,17 @@
+com.mitan.weldRobot.simpleDemo-jetified-android-gif-drawable-1.2.28-0 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/06388c87e1c288568e36099356b812fb/transformed/jetified-android-gif-drawable-1.2.28/res
+com.mitan.weldRobot.simpleDemo-jetified-drawee-2.5.0-1 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/0678f6ec823ec63e3ee8dc05fdae0e6e/transformed/jetified-drawee-2.5.0/res
+com.mitan.weldRobot.simpleDemo-webkit-1.5.0-2 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/6eefa1986fd028d9c2a6d06175d4f2fd/transformed/webkit-1.5.0/res
+com.mitan.weldRobot.simpleDemo-jetified-glide-4.9.0-3 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/749f7d253d6272a1512fcdb00bcd3c5b/transformed/jetified-glide-4.9.0/res
+com.mitan.weldRobot.simpleDemo-jetified-lib.5plus.base-release-4 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/751743b41466e79bd4d9c53e9ed78fe5/transformed/jetified-lib.5plus.base-release/res
+com.mitan.weldRobot.simpleDemo-recyclerview-1.1.0-5 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/7ebe4587b02fdf6b712b324d7d3adb55/transformed/recyclerview-1.1.0/res
+com.mitan.weldRobot.simpleDemo-jetified-uniapp-v8-release-6 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/812b8cac47f212f9ece7af90e40dcbbe/transformed/jetified-uniapp-v8-release/res
+com.mitan.weldRobot.simpleDemo-jetified-appcompat-resources-1.1.0-7 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/93773354437d2fdb0cec786de892b229/transformed/jetified-appcompat-resources-1.1.0/res
+com.mitan.weldRobot.simpleDemo-appcompat-1.1.0-8 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/9eeb30f4aa8cd90015309ee238e675a8/transformed/appcompat-1.1.0/res
+com.mitan.weldRobot.simpleDemo-core-1.1.0-9 /Users/liminglidehua/.gradle/caches/8.11.1/transforms/b208fc1fa734e0528687ea61bd7ccbb7/transformed/core-1.1.0/res
+com.mitan.weldRobot.simpleDemo-pngs-10 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/generated/res/pngs/debug
+com.mitan.weldRobot.simpleDemo-resValues-11 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/generated/res/resValues/debug
+com.mitan.weldRobot.simpleDemo-packageDebugResources-12 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.mitan.weldRobot.simpleDemo-packageDebugResources-13 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.mitan.weldRobot.simpleDemo-debug-14 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/build/intermediates/merged_res/debug/mergeDebugResources
+com.mitan.weldRobot.simpleDemo-debug-15 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/src/debug/res
+com.mitan.weldRobot.simpleDemo-main-16 /Users/liminglidehua/Downloads/最新版/4.75/Android-SDK@4.75.82448_20250701/HBuilder-Integrate-AS/simpleDemo/src/main/res

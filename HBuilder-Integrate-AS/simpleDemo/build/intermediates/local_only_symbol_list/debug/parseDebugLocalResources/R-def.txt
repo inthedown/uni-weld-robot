@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+drawable icon
+drawable icon1
+drawable launch_screen
+drawable logo
+drawable push1
+drawable splash1
+string app_name
+style DCloudActivityTheme
+style LaunchTheme

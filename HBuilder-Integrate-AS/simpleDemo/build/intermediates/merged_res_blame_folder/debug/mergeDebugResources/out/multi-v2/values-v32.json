@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mitan.weldRobot.simpleDemo-mergeDebugResources-12:/values-v32/values-v32.xml",
+            "map": [
+                {
+                    "source": "/Users/liminglidehua/.gradle/caches/8.11.1/transforms/751743b41466e79bd4d9c53e9ed78fe5/transformed/jetified-lib.5plus.base-release/res/values-v32/values-v32.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "100",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "469"
+                    }
+                }
+            ]
+        }
+    ]
+}
